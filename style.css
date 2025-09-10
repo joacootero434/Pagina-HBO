@@ -1,0 +1,659 @@
+
+body {
+  margin: 0;
+  background-color: #020202;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  width: 1440px;
+  overflow-x: hidden;
+}
+a{
+  text-decoration: none;
+}
+.tituloSeccion {
+  font-size: 36px;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.anchoPeq {
+   width: 100%;
+   margin-left: 20px;
+   margin-bottom: 70px;
+   font-weight: 100;
+
+ }
+
+/* HEADER FIJO */
+.barraSuperiorFija {
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  height: 60px;
+  width: auto;
+  background-color: rgb(0, 0, 0);
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.contenedorHeader {
+  height: 70px;
+  width: 1440px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.logoArea {
+  width: 50px;
+  height: 34px;
+}
+
+.menuPrincipal {
+  display: flex;
+  gap: 13px;
+  margin-left: -470px;
+}
+
+.itemMenu {
+  font-size: 14px;
+  color: #e7e7ea;
+  opacity: 0.9;
+  cursor: pointer;
+  padding: 9px;
+  text-decoration-line: none;
+    &:hover{
+    background-color: #9c9c9c;
+    border-radius: 10px;
+    text-decoration: none;
+
+  }
+}
+
+.accionesHeader {
+  display: flex;
+  gap: 14px;
+}
+
+.botonHeader {
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 12px;
+  font-size: 13px;
+  border: 1px solid rgba(255,255,255,0.25);
+  font-weight: bold;
+  cursor: pointer;
+  &:hover{
+    background-color: #9c9c9c;
+  }
+}
+
+.botonIngreso { background-color: transparent; border: none;; color: #ffffff;}
+.botonSuscribite { background-color: #ffffff; color: #0b0b0f; border: 0px; }
+
+
+.seccionHero {
+  position: relative;
+  height: 760px;
+  width: 1500px;
+  background-image: url(https://wallpapers.com/images/hd/american-movie-posters-z0puq43u0qbtr6j2.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.capaOscura {
+  position: absolute;
+  left: 0px; top: 0px;
+  width: 1500px; height: 760px;
+  background: rgba(0, 0, 0, 0.623);
+}
+
+.bloqueTituloHero {
+  position: absolute;
+  width: 1440px;
+  height: 560px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.logoHboGigante {
+  margin-top: 600px;
+  width: 300px;
+  line-height: 110px;
+  margin-left: 50px;
+
+}
+
+.textoPlanes {
+font-size: 24px;
+  margin-left: 50px;
+
+}
+
+.botonHero {
+  margin-top: 10px;
+  height: 46px;
+ padding: 14px;
+  background-color: #ffffff;
+  color: #0b0b0f;
+  border-radius: 10px;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  border: none;
+  justify-content: center;
+  cursor: pointer;
+    margin-left: 50px;
+    &:hover{
+    background-color: #9c9c9c;
+  }
+}
+
+
+.seccionPlanes {
+  width: 1440px;
+  padding-top: 20px;
+  padding-bottom: 30px;
+   background-color: #020202;
+}
+
+.selectorPago {
+ position: relative;
+  width: 700px;
+  height: 46px;               
+  margin: 0 auto 24px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.etiquetaAhorro {
+  position: absolute;
+margin-bottom: 75px;
+margin-left: 240px;
+  font-size: 12px;
+  background-color: transparent;
+  padding: 4px 10px;
+  border-radius: 12px;
+  color: #e6e7ff;
+  border: none;
+  font-weight: bold;
+}
+
+.botonTipoPago {
+  width: 240px;
+  height: 40px;
+  border-radius: 20px;
+  background-color: #0d0d14;
+  color: #e6e6ef;
+  font-size: 16px;
+  cursor: pointer;
+  border: none
+}
+
+.botonTipoPago.activo {
+  background-color: #ffffff;
+  color: #0b0b0f;
+  border: 2px solid #ffffff;
+}
+
+.vistaPlanes {
+  width: 1320px;   
+  margin-left: 60px;
+  margin-right: 60px;
+  display: none;     
+  gap: 24px;
+  justify-content: space-between;
+}
+
+.vistaPlanes.visible { display: flex; }
+
+.bordePlanes {
+  height: 1px;
+  background-color: rgba(255,255,255,0.12);
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+
+.opcionPago {
+  width: 150px;
+  height: 36px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #cfcfe9;
+}
+
+.opcionPagoActiva { background-color: #2a2a3a; color: #ffffff; }
+
+.filaPlanes {
+  margin-top: 30px;
+  width: 1200px;
+  margin-left: 120px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.tarjetaPlan {
+  width: 320px;
+  background-color: #eaeaea;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 7px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.oculto { display: none; }
+
+.tituloPlan {
+  color: #0b0b0f;
+  font-size: 22px;
+  margin-bottom: 1px;
+  font-weight: 600;
+ margin-top: -1px;
+
+}
+
+.listaPlan {
+  display: flex;
+  flex-direction: column;
+}
+
+.bordePlanes{
+    color: rgb(201, 201, 201);
+    font-weight: lighter;
+    margin-bottom: 35px;
+   
+}
+
+.lineaPlan {
+  color: #0b0b0f;
+  font-size: 14px;
+  margin: 1px;
+}
+
+.precioPlan1 {
+  color: #0b0b0f;
+  font-size: 23px;
+  font-weight: bolder;
+  margin-bottom: 63px;
+}
+.precioPlan2 {
+  color: #0b0b0f;
+  font-size: 23px;
+  font-weight: bolder;
+  margin-bottom: 45px;
+}
+.precioPlan3 {
+  color: #0b0b0f; 
+  font-size: 23px;
+  font-weight: bolder;
+
+}
+
+.precioMes {
+  font-size: 14px;
+  opacity: 0.8;
+  display: inline;
+}
+
+.botonPlan {
+  display: inline;
+  margin-top: 12px;
+  height: 38px;
+  border-radius: 8px;
+  border: none;
+  color: #e6e7ff;
+  width: 140px;
+  background-color: #3d3df5;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.notaPlan {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #9aa0c6;
+}
+
+.leyendaPlan {
+  width: 1200px;
+  margin-left: 120px;
+  margin-top: 36px;
+  font-size: 12px;
+  color: #9aa0c6;
+}
+
+
+.seccionTiras { width: 1440px; padding-bottom: 20px; }
+
+.tiraGrande {
+  width: 1440px;
+  display: flex;
+  gap: 1px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.posterAlto {
+  width: 280px;
+  height: 570px;
+  background-color: #1c1c28;
+  background-size: 230px 340px;
+  background-position: center;
+}
+
+
+
+.seccionEstrenos { width: 1540px; padding-bottom: 30px; }
+
+.gridEstrenos {
+  width: 1200px;
+  margin-left: 120px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.tituloSeccion{
+    color: #cacceb;
+    font-size: 35px;
+    width: 100%;
+
+}
+
+.cardEstreno {
+  width: 320px;
+  height: 210px;
+  background-size: 360px 210px;
+  background-position: center;
+}
+
+.logoAbajo{
+    width: 300px;
+    display: flex;
+    align-items: center;
+    margin-top: 80px;
+    margin-bottom: 60px;
+}
+
+.bloqueCategorias {
+  width: 1440px;
+  margin-top: 20px;
+  padding-bottom: 10px;
+}
+
+.subtituloSeccion {
+  font-size: 22px;
+  text-align: center;
+  opacity: 0.9;
+  margin: 0px 0px 6px 0px;
+}
+
+.cabeceraCategorias {
+  width: 1440px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.tituloCategoria {
+  font-size: 56px;
+  margin: 0px;
+}
+
+.flechaCategoria {
+  position: absolute;
+  top: 16px;
+  width: 56px;
+  height: 56px;
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 23px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 32px;
+  line-height: 42px;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+}
+
+.flechaIzquierda { left: 110px; }
+.flechaDerecha   { right: 110px; }
+
+.galeriaCategoria {
+  width: 1240px;
+  margin-left: 100px;   
+  margin-right: 100px;
+  display: flex;
+  flex-wrap: wrap;      
+  gap: 24px;
+  justify-content: center;
+}
+
+.tarjetaContenido {
+  position: relative;
+  width: 380px;
+  height: 220px;
+  background-color: #151520;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.imgContenido {
+  width: 380px;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.pieContenido {
+  position: absolute;
+  left: 0px; right: 0px; bottom: 0px;
+  padding: 16px 14px;
+  background-image: linear-gradient(0deg, rgba(0,0,0,0.85) 0px, rgba(0,0,0,0) 120px);
+}
+
+.tituloContenido {
+  margin: 0px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.subContenido {
+  margin: 6px 0 0 0;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+
+.seccionFaq {
+flex-direction: column;
+display: flex;
+align-items: center;
+  width: 900px;
+  margin-left: 190px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+
+}
+
+.seccionFaq { width: 80%;
+   padding-top: 20px; 
+   padding-bottom: 30px; }
+.logoAbajo { width: 280px; 
+  display: block; 
+margin-left: -100px;
+  margin-bottom: 32px; }
+
+
+.listaFaq { width: 100%; margin-left: 100px; margin-right: 160px;  }
+.bloqueFaq { border-bottom: 1px solid rgba(255,255,255,0.18); }
+
+.faqItem {
+  width: 80%;
+  height: 74px;
+  padding: 0px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  border: 0px;
+  cursor: pointer;
+}
+
+.faqTexto { font-size: 22px;
+   line-height: 20px; 
+   color: #e7e7ea;
+    text-align: left; }
+.faqItem:hover .faqTexto { color: #ffffffb3; }
+
+.faqIcono {
+  margin-right: -230px;
+  width: 18px; height: 18px;
+  border-right: 2px solid #ffffff;;
+  border-bottom: 2px solid #ffffff;
+  transform: rotate(-135deg);
+  transition: transform .2s ease, border-color .2s ease;
+  opacity: 0.9;
+}
+.faqItem:hover .faqIcono { border-color: #ffffffb3; }
+
+
+.bloqueFaq.abierto .faqIcono { transform: rotate(45deg); }
+
+
+.faqRespuesta {
+  overflow: hidden;
+  max-height: 0px;                 
+  transition: max-height .3s ease;
+  padding: 0px 18px;               
+}
+
+.bloqueFaq.abierto .faqRespuesta {
+  max-height: 500px;               
+}
+
+.faqParrafo {
+  font-size: 22px;
+  line-height: 32px;
+  margin: 12px 0px 22px 0px;
+  color: #e7e7ea;
+}
+
+
+.aclaracionAcordeonFaq{
+  font-size: 12px;
+  font-style: italic;
+}
+
+.tituloAcordeonFaq{
+  font-weight: bold;
+  margin-left: -30px;
+}
+
+.pieSitio {
+  width: 1440px;
+  padding-top: 28px;
+  padding-bottom: 32px;
+  background-color: #020202;
+}
+
+.menuPie {
+  width: 1200px;
+  margin-left: 120px;
+  margin-right: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.grupoEnlaces {
+  list-style: none;
+  margin: 0px;
+  padding: 0px;
+  min-width: 180px;
+}
+
+.tituloGrupo {
+  margin: 0px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.botonPie {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 8px;
+  background-color: transparent;
+  border: none;
+  font-size: 14px;
+  color: #ffffff;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  &hover{  
+  background-color: #2a2a3a;
+  color: #ffffff;
+  }
+}
+
+
+.textoCopy {
+  width: 1200px;
+  margin-left: 120px;
+  margin-right: 120px;
+  margin-top: 16px;
+  margin-bottom: 14px;
+  font-size: 12px;
+  color: #9aa0c6;
+  text-align: center;
+}
+
+.filaRedes {
+  width: 1200px;
+  margin-left: 120px;
+  margin-right: 120px;
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+}
+
+.iconoRed { display: block; width: 28px; height: 28px; }
+
+.imgRed {
+  width: 28px;
+  height: 28px;
+  display: block;
+ 
+  opacity: 0.9;
+  transition: opacity 0.25s ease;
+}
+
+.imgRed:hover {
+  opacity: 1;
+}
